@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://helixoriginator.github.io/naad-brahma-consciousness-maya-cosmogenesis/sitemap.xml
